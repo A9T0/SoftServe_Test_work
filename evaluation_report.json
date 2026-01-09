@@ -1,0 +1,42 @@
+{
+  "total_queries": 3,
+  "avg_results_per_query": 15.0,
+  "avg_relevance_score": 0.7555555555555555,
+  "avg_keyword_coverage": 0.3333333333333333,
+  "articles_with_images_percentage": 0.9111111111111111,
+  "individual_evaluations": [
+    {
+      "query": "Що нового в OpenAI?",
+      "num_results": 15,
+      "has_answer": true,
+      "articles_found": 15,
+      "articles_with_images": 14,
+      "keyword_coverage": 0.3333333333333333,
+      "relevance_score": 0.8666666666666667,
+      "keywords_checked": 5,
+      "relevant_articles": 13
+    },
+    {
+      "query": "Які новини про мультимодальні моделі?",
+      "num_results": 15,
+      "has_answer": true,
+      "articles_found": 15,
+      "articles_with_images": 13,
+      "keyword_coverage": 0.0,
+      "relevance_score": 0.7333333333333333,
+      "keywords_checked": 7,
+      "relevant_articles": 11
+    },
+    {
+      "query": "Що таке агентна AI?",
+      "num_results": 15,
+      "has_answer": true,
+      "articles_found": 15,
+      "articles_with_images": 14,
+      "keyword_coverage": 0.6666666666666666,
+      "relevance_score": 0.6666666666666666,
+      "keywords_checked": 6,
+      "relevant_articles": 10
+    }
+  ]
+}
